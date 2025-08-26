@@ -4,11 +4,12 @@ It is likely that you have had questions and struggles along the way, and we wil
 \
 If you haven't done so, please send me an email to remind me to add you to the following accounts:  
 * Github  
-* Dropbox  
+* Box 
+* Overleaf
 * gaucho (group computational server)
 * ORC group  (shared folder space provided by ORC)
 * CAEDM J drive group (shared folder space provided by college) 
-* Slack (for remote communication)
+* Microsoft Team (for remote communication)
 * Group email list
 
 In this email, please include the following information:
